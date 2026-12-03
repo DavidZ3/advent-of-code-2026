@@ -8,5 +8,8 @@
 !*/
 
 ### Above combination will ignore all files without extension ###
-
 *.o
+
+# AOC doesn't want us uploading inputs
+*input*
+*.txt
